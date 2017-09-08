@@ -23,7 +23,16 @@ POST http://userapi.qwep.ru/authorization?json HTTP/1.1
 ```
 
 Ответ:
-```
-{"Response":{"entity":{"token":"SECRET","type":"Bearer"},"errors":[],"warnings":[]}}
+```JSON
+{
+	"Response": {
+		"entity": {
+			"token": "TPYDICJIDU883JXCUIA19IUGPP",
+			"type": "Bearer"
+		},
+		"errors": [],
+		"warnings": []
+	}
+}
 ```
 
