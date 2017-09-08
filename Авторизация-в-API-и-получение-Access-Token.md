@@ -3,14 +3,14 @@
 POST /authorization
 
 Параметры:
-- authorizationCode — код авторизации
-- applicationId — ID приложения
+- authorizationCode — код авторизации, text
+- applicationId — ID приложения, integer
 
 Ответ:
 - token — токен для осуществления запросов к API, text
 - type — тип токена (Bearer), text
 
-Пример:
+**Пример:**
 
 Запрос:
 ```
