@@ -15,7 +15,7 @@ POST http://userapi.qwep.ru/authorization?json HTTP/1.1
 {
         "Request": {
 		"RequestData": {
-			"authorizationCode": "QWERTY",
+			"authorizationCode": "SAIUUCJIAMEJHFIUA33SA",
 			"applicationId": "1"
 		}
 	}
