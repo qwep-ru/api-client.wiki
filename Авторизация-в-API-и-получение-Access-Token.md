@@ -4,7 +4,7 @@ POST /authorization
 
 Параметры:
 - authorizationCode — код авторизации, text
-- applicationId — ID приложения, integer
+- applicationNum — ID приложения, integer
 
 Ответ:
 - token — токен для осуществления запросов к API, text
@@ -20,7 +20,7 @@ POST http://userapi.qwep.ru/authorization?json HTTP/1.1
         "Request": {
 		"RequestData": {
 			"authorizationCode": "SAIUUCJIAMEJHFIUA33SA",
-			"applicationId": "1"
+			"applicationNum": "1"
 		}
 	}
 }
