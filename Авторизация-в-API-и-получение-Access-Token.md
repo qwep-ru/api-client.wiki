@@ -14,7 +14,7 @@ POST /authorization
 
 Запрос:
 ```
-POST http://userapi.qwep.ru/authorization?json HTTP/1.1
+POST https://userapi.qwep.ru/authorization?json HTTP/1.1
 
 {
         "Request": {
