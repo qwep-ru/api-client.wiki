@@ -33,7 +33,7 @@ POST https://userapi.qwep.ru/authorization?json HTTP/1.1
 {
 	"Response": {
 		"entity": {
-			"token": "TPYDICJIDU883JXCUIA19IUGPP",
+			"token": "n439fn3nn2jsoasmnsh437dnbc94b48cb",
 			"type": "Bearer"
 		},
 		"errors": [],
